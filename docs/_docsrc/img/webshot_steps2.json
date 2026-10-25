@@ -1,0 +1,217 @@
+{
+ "out": "C:/Users/HideoA/Desktop/Calude/housing-kikan-web/docs/_docsrc/img",
+ "width": 1440,
+ "height": 1000,
+ "steps": [
+  {
+   "goto": "http://localhost:7191/"
+  },
+  {
+   "waitFor": "form.login-box"
+  },
+  {
+   "fill": "form.login-box input:not([type=password])",
+   "value": "buchou"
+  },
+  {
+   "fill": "form.login-box input[type=password]",
+   "value": "<README の初期パスワード>"
+  },
+  {
+   "click": "form.login-box button[type=submit]"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 2000
+  },
+  {
+   "goto": "http://localhost:7191/housing/leads"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(async()=>{const btns=(t)=>[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.closest('.modal'));const rows=()=>[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));const t=\"\\u63a5\\u89e6\\u8a18\\u9332\\u3092\\u8ffd\\u52a0\";for(const r of rows()){r.click();await new Promise(z=>setTimeout(z,80));const b=btns(t).find(b=>!b.disabled);if(b){b.click();return true}}return false})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "06_LEAD_D2_接触記録を追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "goto": "http://localhost:7191/rental/applications"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(async()=>{const btns=(t)=>[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.closest('.modal'));const rows=()=>[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));const t=\"\\u5be9\\u67fb\\u7d50\\u679c\\u3092\\u767b\\u9332\";for(const r of rows()){r.click();await new Promise(z=>setTimeout(z,80));const b=btns(t).find(b=>!b.disabled);if(b){b.click();return true}}return false})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "18_RENTAL_APP_D2_審査結果を登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "goto": "http://localhost:7191/rental/terminations"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(async()=>{const btns=(t)=>[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.closest('.modal'));const rows=()=>[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));const t=\"\\u6577\\u91d1\\u3092\\u7cbe\\u7b97\\u3059\\u308b\";for(const r of rows()){r.click();await new Promise(z=>setTimeout(z,80));const b=btns(t).find(b=>!b.disabled);if(b){b.click();return true}}return false})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "21_TERMINATION_D2_敷金を精算する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "goto": "http://localhost:7191/after/inspections"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(async()=>{const btns=(t)=>[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.closest('.modal'));const rows=()=>[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));const t=\"\\u8a2a\\u554f\\u65e5\\u7a0b\\u3092\\u6c7a\\u3081\\u308b\";for(const r of rows()){r.click();await new Promise(z=>setTimeout(z,80));const b=btns(t).find(b=>!b.disabled);if(b){b.click();return true}}return false})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "30_INSPECTION_D1_訪問日程を決める",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "goto": "http://localhost:7191/after/inspections"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(async()=>{const btns=(t)=>[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.closest('.modal'));const rows=()=>[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));const t=\"\\u70b9\\u691c\\u3092\\u5b9f\\u65bd\\u3059\\u308b\";for(const r of rows()){r.click();await new Promise(z=>setTimeout(z,80));const b=btns(t).find(b=>!b.disabled);if(b){b.click();return true}}return false})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "30_INSPECTION_D2_点検を実施する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "goto": "http://localhost:7191/after/repairs"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(async()=>{const btns=(t)=>[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.closest('.modal'));const rows=()=>[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));const t=\"\\u5b8c\\u4e86\\u3092\\u8a18\\u9332\\u3059\\u308b\";for(const r of rows()){r.click();await new Promise(z=>setTimeout(z,80));const b=btns(t).find(b=>!b.disabled);if(b){b.click();return true}}return false})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "32_REPAIR_D2_完了を記録する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "goto": "http://localhost:7191/care/shifts"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "eval": "(()=>{const s=document.querySelector('form.filters select');const o=[...s.options].find(o=>o.value);const set=Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set;set.call(s,o.value);s.dispatchEvent(new Event('change',{bubbles:true}));})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "document.querySelector('form.filters button[type=submit]').click()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "27_SHIFT_F_施設選択後"
+  },
+  {
+   "eval": "(()=>{const b=[...document.querySelectorAll('button')].find(b=>b.innerText.trim()==='シフトを追加'&&!b.disabled);if(b)b.click()})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "27_SHIFT_D1_シフトを追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  }
+ ]
+}

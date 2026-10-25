@@ -1,0 +1,2187 @@
+{
+ "out": "C:/Users/HideoA/Desktop/Calude/housing-kikan-web/docs/_docsrc/img",
+ "width": 1440,
+ "height": 1000,
+ "steps": [
+  {
+   "goto": "http://localhost:7191/"
+  },
+  {
+   "waitFor": "form.login-box"
+  },
+  {
+   "shot": "W00_ログイン"
+  },
+  {
+   "fill": "form.login-box input:not([type=password])",
+   "value": "buchou"
+  },
+  {
+   "fill": "form.login-box input[type=password]",
+   "value": "<README の初期パスワード>"
+  },
+  {
+   "click": "form.login-box button[type=submit]"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 2500
+  },
+  {
+   "goto": "http://localhost:7191/"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "01_DASHBOARD"
+  },
+  {
+   "goto": "http://localhost:7191/approval"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "02_APPROVAL"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u81ea\\u5206\\u304c\\u51fa\\u3057\\u305f\\u7533\\u8acb\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "02_APPROVAL_T1_自分が出した申請"
+  },
+  {
+   "goto": "http://localhost:7191/approval"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "goto": "http://localhost:7191/housing/lands"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "03_LAND"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "03_LAND_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u7de8\\u96c6\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "03_LAND_D2_編集",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/subdivisions"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "04_SUBDIVISION"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "04_SUBDIVISION_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/lots"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "05_LOT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u533a\\u753b\\u5225\\u63a1\\u7b97\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "05_LOT_T1_区画別採算"
+  },
+  {
+   "goto": "http://localhost:7191/housing/lots"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "05_LOT_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/leads"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "06_LEAD"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u63a5\\u89e6\\u8a18\\u9332\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "06_LEAD_T1_接触記録"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u53cd\\u97ff\\u5143\\u5225 \\u6210\\u7d04\\u7387\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "06_LEAD_T2_反響元別 成約率"
+  },
+  {
+   "goto": "http://localhost:7191/housing/leads"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "06_LEAD_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u63a5\\u89e6\\u8a18\\u9332\\u3092\\u8ffd\\u52a0\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "06_LEAD_D2_接触記録を追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/contracts"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "07_SALES_CONTRACT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "07_SALES_CONTRACT_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5165\\u91d1\\u4e88\\u5b9a\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "07_SALES_CONTRACT_D2_入金予定を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u89e3\\u7d04\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "07_SALES_CONTRACT_D3_解約する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/constructions"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "08_CONSTRUCTION"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "08_CONSTRUCTION_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5de5\\u7a0b\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "08_CONSTRUCTION_D2_工程を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/budgets"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "09_BUDGET"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "09_BUDGET_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5185\\u8a33\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "09_BUDGET_D2_内訳を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/orders"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "10_PURCHASE"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "10_PURCHASE_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u539f\\u4fa1\\u3092\\u8a08\\u4e0a\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "10_PURCHASE_D2_原価を計上する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/housing/handovers"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "11_HANDOVER"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5f15\\u6e21\\u3057\\u3092\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "11_HANDOVER_D1_引渡しを登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/development/projects"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "12_DEV_PROJECT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u6295\\u8cc7\\u6d88\\u5316\\u72b6\\u6cc1\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "12_DEV_PROJECT_T1_投資消化状況"
+  },
+  {
+   "goto": "http://localhost:7191/development/projects"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "12_DEV_PROJECT_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u6bb5\\u968e\\u30fb\\u8cc7\\u91d1\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "12_DEV_PROJECT_D2_段階・資金を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/development/fundings"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "13_DEV_FUNDING"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "13_DEV_FUNDING_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/development/malls"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "14_MALL"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u30c6\\u30ca\\u30f3\\u30c8\\u533a\\u753b\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "14_MALL_T1_テナント区画"
+  },
+  {
+   "goto": "http://localhost:7191/development/malls"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();H.tab(\"\\u30c6\\u30ca\\u30f3\\u30c8\\u533a\\u753b\");})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u533a\\u753b\\u3092\\u8ffd\\u52a0\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "14_MALL_D1_区画を追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/development/tenants"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "15_TENANT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "15_TENANT_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u89e3\\u7d04\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "15_TENANT_D2_解約する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/development/tenant-sales"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "16_TENANT_SALES"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u58f2\\u4e0a\\u3092\\u5831\\u544a\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "16_TENANT_SALES_D1_売上を報告する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5f53\\u6708\\u306e\\u8cc3\\u6599\\u8acb\\u6c42\\u3092\\u4f5c\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "16_TENANT_SALES_D2_当月の賃料請求を作る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/rental/buildings"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "17_BUILDING"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u90e8\\u5c4b\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "17_BUILDING_T1_部屋"
+  },
+  {
+   "goto": "http://localhost:7191/rental/buildings"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "17_BUILDING_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();H.tab(\"\\u90e8\\u5c4b\");})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u90e8\\u5c4b\\u3092\\u8ffd\\u52a0\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "17_BUILDING_D2_部屋を追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/rental/applications"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "18_RENTAL_APP"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u7533\\u8fbc\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "18_RENTAL_APP_D1_新規申込",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5be9\\u67fb\\u7d50\\u679c\\u3092\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "18_RENTAL_APP_D2_審査結果を登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u8cc3\\u8cb8\\u501f\\u5951\\u7d04\\u3092\\u8d77\\u3053\\u3059\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "18_RENTAL_APP_D3_賃貸借契約を起こす",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/rental/leases"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "19_LEASE"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "19_LEASE_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u66f4\\u65b0\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "19_LEASE_D2_更新する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/rental/billings"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "20_LEASE_BILLING"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5f53\\u6708\\u5206\\u3092\\u307e\\u3068\\u3081\\u3066\\u4f5c\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "20_LEASE_BILLING_D1_当月分をまとめて作る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/rental/terminations"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "21_TERMINATION"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u89e3\\u7d04\\u4e88\\u544a\\u3092\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "21_TERMINATION_D1_解約予告を登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u6577\\u91d1\\u3092\\u7cbe\\u7b97\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "21_TERMINATION_D2_敷金を精算する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/care/facilities"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "22_FACILITY"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u5c45\\u5ba4\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "22_FACILITY_T1_居室"
+  },
+  {
+   "goto": "http://localhost:7191/care/facilities"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "22_FACILITY_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();H.tab(\"\\u5c45\\u5ba4\");})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5c45\\u5ba4\\u3092\\u8ffd\\u52a0\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "22_FACILITY_D2_居室を追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/care/residents"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "23_RESIDENT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "23_RESIDENT_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/care/contracts"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "24_CARE_CONTRACT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "24_CARE_CONTRACT_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u9000\\u5c45\\u3092\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "24_CARE_CONTRACT_D2_退居を登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/care/usages"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "25_CARE_USAGE"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5229\\u7528\\u3092\\u8a18\\u9332\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "25_CARE_USAGE_D1_利用を記録する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/care/billings"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "26_CARE_BILLING"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5f53\\u6708\\u5206\\u3092\\u307e\\u3068\\u3081\\u3066\\u4f5c\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "26_CARE_BILLING_D1_当月分をまとめて作る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/care/shifts"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "27_SHIFT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u30b7\\u30d5\\u30c8\\u3092\\u8ffd\\u52a0\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "27_SHIFT_D1_シフトを追加",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/after/properties"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "28_PROPERTY"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "28_PROPERTY_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u4fdd\\u8a3c\\u30fb\\u70b9\\u691c\\u30fb\\u4e0d\\u5177\\u5408\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "28_PROPERTY_D2_保証・点検・不具合を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/after/warranties"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "29_WARRANTY"
+  },
+  {
+   "goto": "http://localhost:7191/after/inspections"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "30_INSPECTION"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u8a2a\\u554f\\u65e5\\u7a0b\\u3092\\u6c7a\\u3081\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "30_INSPECTION_D1_訪問日程を決める",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u70b9\\u691c\\u3092\\u5b9f\\u65bd\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "30_INSPECTION_D2_点検を実施する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/after/defects"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "31_DEFECT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u4e0d\\u5177\\u5408\\u3092\\u53d7\\u3051\\u4ed8\\u3051\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "31_DEFECT_D1_不具合を受け付ける",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u88dc\\u4fee\\u5de5\\u4e8b\\u3092\\u8d77\\u3053\\u3059\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "31_DEFECT_D2_補修工事を起こす",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/after/repairs"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "32_REPAIR"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "32_REPAIR_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5b8c\\u4e86\\u3092\\u8a18\\u9332\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "32_REPAIR_D2_完了を記録する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/accounting/invoices"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "33_INVOICE"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u660e\\u7d30\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "33_INVOICE_D1_明細を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/accounting/receipts"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "34_RECEIPT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u5165\\u91d1\\u3092\\u767b\\u9332\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "34_RECEIPT_D1_入金を登録する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u6d88\\u8fbc\\u660e\\u7d30\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "34_RECEIPT_D2_消込明細を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/accounting/payables"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "35_PAYABLE"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u652f\\u6255\\u5b9f\\u7e3e\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "35_PAYABLE_T1_支払実績"
+  },
+  {
+   "goto": "http://localhost:7191/accounting/payables"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();H.tab(\"\\u8cb7\\u639b\");})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u8cb7\\u639b\\u3092\\u767b\\u9332\\u3059\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "35_PAYABLE_D1_買掛を登録する",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/accounting/journals"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "36_JOURNAL"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u660e\\u7d30\\u3092\\u898b\\u308b\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "36_JOURNAL_D1_明細を見る",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/accounting/reports"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "37_REPORT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u6708\\u5225\\u58f2\\u4e0a\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "37_REPORT_T1_月別売上"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.tab(\"\\u8a66\\u7b97\\u8868\")})()"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "37_REPORT_T2_試算表"
+  },
+  {
+   "goto": "http://localhost:7191/accounting/reports"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "goto": "http://localhost:7191/master/partners"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "38_M_PARTNER"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "38_M_PARTNER_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/master/items"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "39_M_ITEM"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u65b0\\u898f\\u767b\\u9332\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "39_M_ITEM_D1_新規登録",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/master/users"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "40_M_USER"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u7de8\\u96c6\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "40_M_USER_D1_編集",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/master/departments"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "41_M_DEPARTMENT"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close();})()"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.row(0)})()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};window.__opened=H.btn(\"\\u7de8\\u96c6\")})()"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "41_M_DEPARTMENT_D1_編集",
+   "selector": ".modal"
+  },
+  {
+   "eval": "(()=>{const H={btn:(t,n=0)=>{const bs=[...document.querySelectorAll('button')].filter(b=>b.innerText.replace(/\\s+/g,' ').trim()===t&&!b.disabled&&!b.closest('.modal'));if(bs[n]){bs[n].click();return true}return false},row:(n=0)=>{const rs=[...document.querySelectorAll('table.grid tbody tr')].filter(r=>!r.querySelector('.grid-empty'));if(rs[n])rs[n].click()},tab:(t)=>{const b=[...document.querySelectorAll('.tabs .tab')].find(b=>b.innerText.trim()===t);if(b)b.click()},close:()=>{document.querySelectorAll('.modal-close').forEach(b=>b.click())}};H.close()})()"
+  },
+  {
+   "wait": 600
+  },
+  {
+   "goto": "http://localhost:7191/master/accounts"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "42_M_ACCOUNT"
+  },
+  {
+   "goto": "http://localhost:7191/master/audit"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "shot": "43_AUDIT"
+  },
+  {
+   "goto": "http://localhost:7191/"
+  },
+  {
+   "waitFor": "nav.sidebar"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "[...document.querySelectorAll('header button')].find(b=>b.innerText.trim()==='パスワード変更').click()"
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "shot": "W01_パスワード変更",
+   "selector": ".modal"
+  },
+  {
+   "eval": "document.querySelectorAll('.modal-close').forEach(b=>b.click())"
+  }
+ ]
+}
